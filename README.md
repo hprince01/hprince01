@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Prince Hirwa Rutagengwa (Kai)
 
-Networks and Communication Systems student at AUCA , Kigali · AI/ML · Cybersecurity · Full-Stack Developer . Creative development
+Founder & Director at KaiLabs . Networks and Communication Systems student at AUCA , Kigali · AI/ML · Cybersecurity · Full-Stack Developer . Creative development
 
 🔭 Building: [Soma AI](https://github.com/hprince01/soma-ai) (Kinyarwanda NLP), [Kai XSS Lab](https://github.com/hprince01/kai-xss-lab), [Night Drive](https://github.com/hprince01/night-drive) (3D web)
 
